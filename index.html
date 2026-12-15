@@ -1,152 +1,203 @@
 <!DOCTYPE html>
 <html dir="ltr" lang="es">
 <head>
-  <meta name="superpowers" content="mcp-hub=belentani-hub,tools=24,groups=4"><meta name="omega-max" content="senior-agent-enabled">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hbo Noir Icons</title>
-<meta name="description" content="hbo-noir-icons - Producto completo con hero shader y animaciones">
-<meta name="generator" content="repo-cursor-superpowers-v1">
-<meta property="og:title" content="Hbo Noir Icons">
-<meta property="og:description" content="hbo-noir-icons - Producto completo con hero shader y animaciones">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0a09'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e58b07'/%3E%3C/svg%3E">
-<style>
-:root{--bg:#0b0a09;--bg2:#131110;--ink:#f4efe7;--dim:#a89f92;--accent:#e0a35c;
---accent2:#7fa88b;--line:rgba(244,239,231,.14);--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
---sans:ui-sans-serif,"Segoe UI",Inter,system-ui,-apple-system,sans-serif;
---mono:ui-monospace,"Cascadia Mono",Consolas,monospace;--measure:62ch;--radius:14px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;
--webkit-font-smoothing:antialiased}
-.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(18px,4vw,40px);position:relative;z-index:1}
-a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#12100e;padding:10px 16px;z-index:9}
-.skip:focus{left:12px;top:12px}
-header.site{border-bottom:1px solid var(--line);padding:22px 0;display:flex;gap:18px;
-align-items:baseline;justify-content:space-between;flex-wrap:wrap}
-.brand{font-family:var(--serif);font-size:1.05rem;letter-spacing:.01em}
-.brand span{color:var(--dim)}
-nav.site{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:.72rem;
-letter-spacing:.14em;text-transform:uppercase}
-nav.site a{color:var(--dim);text-decoration:none}
-nav.site a:hover,nav.site a[aria-current=page]{color:var(--ink)}
-main{padding:clamp(48px,9vh,104px) 0}
-.eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
-color:var(--accent);margin:0 0 18px}
-h1{font-family:var(--serif);font-size:clamp(2.4rem,7vw,5.2rem);line-height:.95;
-letter-spacing:-.03em;margin:0 0 24px;font-weight:500;text-wrap:balance}
-h2{font-family:var(--serif);font-size:clamp(1.4rem,3vw,2.1rem);line-height:1.15;
-letter-spacing:-.02em;margin:64px 0 18px;font-weight:500}
-h3{font-size:1.02rem;margin:28px 0 10px;letter-spacing:-.01em}
-p,li{max-width:var(--measure);color:var(--ink)}
-.lead{font-size:clamp(1.05rem,2vw,1.28rem);color:var(--dim);max-width:56ch}
-hr{border:0;border-top:1px solid var(--line);margin:clamp(40px,8vh,80px) 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;
-background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:32px 0}
-.cell{background:var(--bg2);padding:22px 20px}
-.cell h3{margin-top:0}
-.cell p{font-size:.9rem;color:var(--dim);margin:0}
-code,kbd{font-family:var(--mono);font-size:.86em;background:rgba(244,239,231,.07);
-padding:2px 6px;border-radius:5px}
-pre{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);
-padding:18px;overflow:auto;max-width:100%}
-pre code{background:none;padding:0}
-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.92rem}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-.pill{display:inline-block;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
-text-transform:uppercase;border:1px solid var(--line);color:var(--dim);padding:3px 9px;border-radius:999px}
-footer.site{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--dim);font-size:.8rem}
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-.reveal{opacity:1;transform:none;transition:none}}
-::selection{background:var(--accent);color:#12100e}
-.webgl-canvas{width:100%;height:400px;background:var(--bg2);border:1px solid var(--line);
-border-radius:var(--radius);margin:24px 0;display:block}
-.superpowers-badge{display:inline-block;font-family:var(--mono);font-size:.65rem;
-letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--accent2);
-color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
-</style>
-<style id="hero-canvas-fit">
-.hero-canvas{position:relative;width:100%;min-height:clamp(260px,52vh,640px);overflow:hidden}
-.hero-canvas>canvas#hero-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-</style>
-<meta name="theme-color" content="#0b0b0f">
-<meta name="color-scheme" content="light dark">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="robots" content="index,follow">
-<meta property="og:locale" content="es_ES">
-<meta name="twitter:title" content="Hbo Noir Icons">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="format-detection" content="telephone=no">
-<meta name="apple-mobile-web-app-capable" content="yes">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de webs — hbo-noir-icons</title>
+  <meta name="description" content="Catálogo de webs desplegadas del ecosistema Belentani. Cada tarjeta es una web con su nombre, descripción y enlace para entrar.">
+  <meta name="generator" content="hbo-noir-icons">
+  <meta property="og:title" content="Catálogo de webs — hbo-noir-icons">
+  <meta property="og:description" content="Catálogo de webs desplegadas del ecosistema Belentani.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#05030a">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305030a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e58b07'/%3E%3C/svg%3E">
+  <style>
+    :root{
+      --bg:#05030a;
+      --bg2:#0b090d;
+      --ink:#f4efe7;
+      --dim:#a89f92;
+      --line:rgba(244,239,231,.12);
+      --accent:#ff073a;
+      --accent2:#d4af37;
+      --accent3:#4de8e0;
+      --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+      --sans:ui-sans-serif,"Segoe UI",Inter,system-ui,-apple-system,sans-serif;
+      --mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
+      --measure:66ch;
+      --radius:16px;
+      --card:1.6rem;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;
+      -webkit-font-smoothing:antialiased}
+    a{color:var(--accent2)}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radius:6px}
+    .skip{position:absolute;left:-9999px;top:0;background:var(--accent2);color:#05030a;padding:10px 16px;z-index:50}
+    .skip:focus{left:12px;top:12px}
+    header.site{border-bottom:1px solid var(--line);padding:24px 0;display:flex;gap:18px;
+      align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+    .brand{font-family:var(--serif);font-size:1.05rem;letter-spacing:.01em}
+    .brand span{color:var(--dim)}
+    nav.site{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:.72rem;
+      letter-spacing:.14em;text-transform:uppercase}
+    nav.site a{color:var(--dim);text-decoration:none}
+    nav.site a:hover,nav.site a[aria-current=page]{color:var(--ink)}
+    main{padding:clamp(40px,8vh,80px) 0}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(18px,4vw,40px);position:relative}
+    .eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+      color:var(--accent2);margin:0 0 14px}
+    h1{font-family:var(--serif);font-size:clamp(2rem,6vw,4rem);line-height:.95;
+      letter-spacing:-.02em;margin:0 0 10px;font-weight:500}
+    .lead{font-size:clamp(1rem,2vw,1.2rem);color:var(--dim);max-width:var(--measure);margin:0 0 32px}
+    h2{font-family:var(--serif);font-size:clamp(1.3rem,3vw,2rem);line-height:1.15;
+      letter-spacing:-.02em;margin:56px 0 16px;font-weight:500}
+    p,li{max-width:var(--measure);color:var(--ink)}
+    hr{border:0;border-top:1px solid var(--line);margin:clamp(32px,7vh,64px) 0}
+    .cat-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+      gap:clamp(14px,3vw,22px);
+      margin:0 0 40px;
+    }
+    .card{
+      position:relative;
+      background:var(--bg2);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      height:100%;
+      transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+    }
+    .card__link{
+      position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;height:100%;
+      color:inherit;text-decoration:none;
+    }
+    .card__link:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radius:var(--radius);z-index:3}
+    .card__body{padding:20px 18px;display:flex;flex-direction:column;flex:1}
+    .card__accent{
+      position:absolute;inset:0 0 0 4px;background:var(--card-accent,var(--accent));opacity:.55;
+      pointer-events:none;z-index:1;transition:opacity .2s ease;
+    }
+    .card:focus-visible .card__accent{opacity:.9}
+    .card__tag{
+      display:inline-block;font-family:var(--mono);font-size:.65rem;letter-spacing:.12em;
+      text-transform:uppercase;border:1px solid var(--line);color:var(--card-accent,var(--accent2));
+      padding:2px 8px;border-radius:999px;margin-bottom:10px
+    }
+    .card__name{font-family:var(--serif);font-size:clamp(1rem,2vw,1.25rem);line-height:1.2;
+      letter-spacing:-.01em;margin:0 0 8px;font-weight:500;color:var(--ink)}
+    .card__desc{font-size:.86rem;color:var(--dim);margin:0 0 14px;line-height:1.55;flex:1}
+    .card__cta{
+      display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.75rem;
+      letter-spacing:.12em;text-transform:uppercase;color:var(--card-accent,var(--accent2));
+      font-weight:600;margin-top:auto
+    }
+    .card__cta::after{content:"→"}
+    .card__footer{
+      padding:12px 18px 16px;border-top:1px solid var(--line);font-family:var(--mono);
+      font-size:.68rem;color:var(--dim);display:flex;justify-content:space-between;gap:8px
+    }
+    .tag{font-size:.68rem}
+    .meta-item{display:flex;gap:6px;align-items:center}
+    .meta-dot{width:6px;height:6px;border-radius:50%;background:var(--card-accent,var(--accent2))}
+    footer.site{border-top:1px solid var(--line);padding:30px 0 48px;color:var(--dim);font-size:.8rem}
+    .empty{text-align:center;padding:48px 0;color:var(--dim)}
+    .empty p{font-size:1.1rem;max-width:40ch;margin:0 auto}
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .card,.card__accent,.card__cta{transition:none}
+    }
+    @media (max-width:480px){
+      .cat-grid{grid-template-columns:1fr}
+    }
+  </style>
 </head>
 <body>
-<a class="skip" href="#contenido">Saltar al contenido</a>
-<header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:baseline;gap:18px;flex-wrap:wrap">
-<div class="brand">hbo-noir-icons <span>Â· ecosistema Belentani Â· WebGL online</span></div>
-<nav class="site" aria-label="NavegaciÃ³n principal"><a href="index.html" aria-current="page">Inicio</a><a href="docs.html">DocumentaciÃ³n</a><a href="accesibilidad.html">Accesibilidad</a><a href="privacidad.html">Privacidad</a><a href="404.html">404</a></nav>
-</div></header>
-<main id="contenido"><div class="wrap">
-<section class="hero">
-    <div class="hero-canvas"><canvas id="hero-canvas" aria-hidden="true" style="width:100%;height:100%;display:block"></canvas></div>
-    <div class="hero-overlay" id="react-hero">
-      <h1>Hbo Noir Icons</h1>
-      <p>Producto completo con home hero, shader WebGL animado, y stack moderno listo para producciÃ³n.</p>
-      <div class="hero-actions">
-        <a href="#" class="btn-primary">Ver CaracterÃ­sticas</a>
-        <a href="#stack" class="btn-secondary">Ver Stack</a>
-      </div>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site">
+    <div class="wrap" style="display:flex;justify-content:space-between;align-items:baseline;gap:18px;flex-wrap:wrap">
+      <div class="brand">hbo-noir-icons <span>· catálogo de webs del ecosistema Belentani</span></div>
+      <nav class="site" aria-label="Navegación principal"><a href="index.html" aria-current="page">Inicio</a><a href="docs.html">Documentación</a><a href="accesibilidad.html">Accesibilidad</a><a href="privacidad.html">Privacidad</a><a href="404.html">404</a></nav>
     </div>
-  </section>
-  <section id="stack">
-    <h2>Stack TecnolÃ³gico</h2>
-    <p>TecnologÃ­as utilizadas en este repositorio.</p>
-    <ul class="stack-list">
-      <li>HTML5</li>
-      <li>CSS3</li>
-      <li>JavaScript</li>
-      <li>WebGL Shader</li>
-      <li>Responsive Design</li>
-    </ul>
-  </section>
-  <footer><p>Â© 2026 Hbo Noir Icons - Parte del ecosistema Belentani</p></footer>
-<!-- belentani-ampliacion:start -->
-<a href="ampliacion.html" data-belentani-ampliacion="1" aria-label="Abrir la ampliaciÃ³n de hbo-noir-icons" style="position:fixed;right:16px;bottom:16px;z-index:2147483647;display:inline-flex;align-items:center;gap:.45rem;padding:.62rem .85rem;border-radius:999px;background:#0f172a;color:#f8fafc;font:600 13px/1.2 system-ui,-apple-system,Segoe UI,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.18);box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap;">AmpliaciÃ³n <span aria-hidden="true">&#8599;</span></a>
-<!-- belentani-ampliacion:end -->
-</div></main>
-<footer class="site"><div class="wrap">
-<p>hbo-noir-icons Â· WebGL listo para servir online Â· <a href="index.html">Inicio</a> Â· <a href="accesibilidad.html">Accesibilidad</a> Â· <a href="privacidad.html">Privacidad</a></p>
-</div></footer>
-<section class="superpowers-mcp" style="margin:2rem 0;padding:1.5rem;border:1px solid #FF2B2B;border-radius:12px;background:#FF2B2B08;"><h2 style="margin:0 0 1rem 0;font-family:sans-serif;color:#FF2B2B;">Superpowers MCP - belentani-hub</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.8rem;"><div><strong>Google:</strong> Drive, Gmail, Gemini, Cloud, Colab</div><div><strong>GitHub:</strong> Codespaces, Repos, Issues, PRs</div><div><strong>IA:</strong> OpenAI ChatGPT, Gemini, Suno</div><div><strong>Social:</strong> LinkedIn, DistroKid</div></div><p style="margin-top:0.8rem;font-size:0.85rem;color:#666;">MCP Hub: belentani-hub | 24 herramientas | 4 grupos</p></section>
-  <script src="C:\Users\USER\workspace\repositorios\heyduck\legacy\omega-superpowers-client.js" defer></script>
-  <script type="application/json" id="hero-data">
-{
-  "eyebrow": "",
-  "title": "Hbo Noir Icons",
-  "subtitle": "Archivo cinematográfico y estudio de iconos para proyectos de BELENTANI. Estética negro profundo con luz líquida violeta, tarjetas de cristal, cascada 3D y modos visuales inspirados en interfaces audiovisuales.",
-  "install": "npm ci && npm run build",
-  "docsHref": "docs.html",
-  "repoHref": "https://github.com/belentani7/hbo-noir-icons",
-  "demoHref": "",
-  "chips": []
-}
-</script>
-<script src="hero.js" defer></script>
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  if (typeof window.initHeroShader !== 'function') return;
-  var css = getComputedStyle(document.documentElement);
-  var a = (css.getPropertyValue('--accent') || '#e0a35c').trim();
-  var b = (css.getPropertyValue('--accent2') || '#7fa88b').trim();
-  window.initHeroShader('hero-canvas', a, b);
-});
-</script>
-
-<script src="site-hero.js" defer></script>
+  </header>
+  <main id="contenido">
+    <div class="wrap">
+      <section class="cat-hero">
+        <p class="eyebrow">Catálogo de webs desplegadas</p>
+        <h1>Cada tarjeta es una web</h1>
+        <p class="lead">Haz clic en cualquier tarjeta para entrar en el desplegado. Nombre, descripción y enlace directo a cada proyecto de BELENTANI.</p>
+      </section>
+      <hr>
+      <section aria-label="Tarjetas de webs">
+        <h2>Webs del ecosistema</h2>
+        <div class="cat-grid" id="catalog"></div>
+        <p class="empty" id="catalog-empty" hidden>
+          <strong>Sin webs disponibles.</strong> No se pudo cargar el catálogo en este momento.
+        </p>
+      </section>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>hbo-noir-icons · Catálogo de webs del ecosistema Belentani · <a href="index.html">Inicio</a> · <a href="accesibilidad.html">Accesibilidad</a> · <a href="privacidad.html">Privacidad</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="catalog-data">
+    [
+      {"id":"belentani-control-panel","name":"Belentani Control Panel","tagline":"Panel de control del ecosistema","description":"Consola de operación central de los proyectos BELENTANI. Estado de despliegues, logs y acceso rápido a cada web del ecosistema.","category":"Operaciones","accent":"#d4af37","url":"https://github.com/belentani7/belentani-control-panel"},
+      {"id":"belentani-design-system","name":"Belentani Design System","tagline":"Sistema de diseño y tokens","description":"Tokens de diseño, componentes y reglas de marca compartidas por todas las webs BELENTANI. Color, tipografía y movimiento.","category":"Diseño","accent":"#4de8e0","url":"https://github.com/belentani7/belentani-design-system"},
+      {"id":"belentani-forge","name":"Belentani Forge","tagline":"Forja de componentes visuales","description":"Fábrica de componentes visuales interactivos: galaxias, shaders y efectos de sonido para proyectos del ecosistema.","category":"Web","accent":"#ff073a","url":"https://github.com/belentani7/belentani-forge"},
+      {"id":"belentani-canciones","name":"Belentani Canciones","tagline":"Letras y canciones","description":"Archivo de letras, prosodia y composiciones musicales del artista BELENTANI. Adaptación lírica entre idiomas.","category":"Música","accent":"#d4af37","url":"https://github.com/belentani7/belentani-canciones"},
+      {"id":"belentani-atlas","name":"Belentani Atlas","tagline":"Atlas de proyectos del ecosistema","description":"Mapa visual y geográfico de todos los proyectos BELENTANI, sus relaciones y estados de desarrollo.","category":"Archivo","accent":"#4de8e0","url":"https://github.com/belentani7/belentani-atlas"},
+      {"id":"bluesail-costa-brava","name":"Bluesail Costa Brava","tagline":"Navegación y Costa Brava","description":"Sitio de experiencia náutica y de alquiler de embarcaciones en la Costa Brava. Identidad visual marítima propia.","category":"Web","accent":"#4de8e0","url":"https://github.com/belentani7/bluesail-costa-brava"},
+      {"id":"bluesails-harbour","name":"Bluesails Harbour","tagline":"Puerto y amarradero","description":"Puerto virtual de la flota Bluesails. Gestión de amarres, llegadas y salidas de embarcaciones.","category":"Herramienta","accent":"#d4af37","url":"https://github.com/belentani7/bluesails-harbour"},
+      {"id":"catamaran-costa-brava","name":"Catamaran Costa Brava","tagline":"Paseos en catamarán","description":"Paseos y alquiler de catamaranes por la Costa Brava. Experiencias de mar en grupo.","category":"Web","accent":"#4de8e0","url":"https://github.com/belentani7/catamaran-costa-brava"},
+      {"id":"cinematic-prompt-formatter","name":"Cinematic Prompt Formatter","tagline":"Formateador de prompts cinematográficos","description":"Herramienta para estructurar y formatear prompts de generación de imagen y video con estética cinematográfica.","category":"Herramienta","accent":"#ff073a","url":"https://github.com/belentani7/cinematic-prompt-formatter"},
+      {"id":"temporal-artifact-detector","name":"Temporal Artifact Detector","tagline":"Detector de artefactos temporales","description":"Analiza y detecta artefactos temporales en flujos de audio y video generados por IA.","category":"Herramienta","accent":"#4de8e0","url":"https://github.com/belentani7/temporal-artifact-detector"},
+      {"id":"webcam-audio-visualizer","name":"Webcam Audio Visualizer","tagline":"Visualizador de audio por webcam","description":"Visualizador de audio en tiempo real usando la webcam y el analizador de la Web Audio API.","category":"Web","accent":"#d4af37","url":"https://github.com/belentani7/webcam-audio-visualizer"},
+      {"id":"lumena","name":"Lumena","tagline":"Luz y atmósfera","description":"Proyecto de luz y atmósfera visual: renderizado de volúmenes, niebla y efectos luminosos en tiempo real.","category":"Arte","accent":"#ff073a","url":"https://github.com/belentani7/lumena"}
+    ]
+  </script>
+  <script>
+    (function(){
+      var dataEl=document.getElementById('catalog-data');
+      var grid=document.getElementById('catalog');
+      var empty=document.getElementById('catalog-empty');
+      var items=[];
+      try{items=JSON.parse(dataEl.textContent||'[]');}catch(e){items=[];}
+      if(!items.length){if(empty)empty.hidden=false;return;}
+      if(empty)empty.hidden=true;
+      items.forEach(function(it){
+        var a=document.createElement('a');
+        a.className='card__link';
+        a.href=it.url;
+        a.target='_blank';
+        a.rel='noopener';
+        var tag=document.createElement('span');tag.className='card__tag';tag.textContent=it.category;
+        var h3=document.createElement('h3');h3.className='card__name';h3.textContent=it.name;
+        var p=document.createElement('p');p.className='card__desc';p.textContent=it.description;
+        var cta=document.createElement('span');cta.className='card__cta';cta.textContent='Entrar';
+        var body=document.createElement('div');body.className='card__body';
+        body.appendChild(tag);body.appendChild(h3);body.appendChild(p);body.appendChild(cta);
+        var accent=document.createElement('div');accent.className='card__accent';accent.style.setProperty('--card-accent',it.accent||'#ff073a');
+        var footer=document.createElement('div');footer.className='card__footer';
+        var meta=document.createElement('div');meta.className='meta-item';
+        var dot=document.createElement('span');dot.className='meta-dot';dot.style.background=it.accent||'#ff073a';
+        var lbl=document.createElement('span');lbl.className='tag';lbl.textContent=it.tagline;
+        meta.appendChild(dot);meta.appendChild(lbl);
+        var lang=document.createElement('span');lang.className='tag';lang.textContent='Web';
+        footer.appendChild(meta);footer.appendChild(lang);
+        var card=document.createElement('article');card.className='card';card.tabIndex=0;
+        card.style.setProperty('--card-accent',it.accent||'#ff073a');
+        card.appendChild(accent);card.appendChild(body);card.appendChild(footer);
+        grid.appendChild(card);
+      });
+    })();
+  </script>
 </body>
 </html>
