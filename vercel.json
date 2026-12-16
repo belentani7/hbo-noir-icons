@@ -3,14 +3,6 @@
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "framework": "vite",
-  "nodeVersion": "22.x",
-  "env": [
-    {
-      "key": "VITE_API_URL",
-      "value": "@vite_api_url",
-      "type": "secret"
-    }
-  ],
   "github": {
     "enabled": true,
     "silent": false
