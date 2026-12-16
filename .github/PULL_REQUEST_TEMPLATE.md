@@ -1,18 +1,21 @@
 ## Resumen
 
-## Tipo de cambio
+<!-- Qué cambia y por qué. -->
 
-- [ ] Corrección
-- [ ] Nueva funcionalidad
-- [ ] Documentación
-- [ ] Mantenimiento
-- [ ] Seguridad
+## Verificación
 
-## Validación
+- [ ] Tests ejecutados y en verde
+- [ ] Build reproducible
+- [ ] `gitleaks detect --source . --redact` limpio
+- [ ] Sin secretos en código, tests ni documentación
+- [ ] R1–R8 revisadas (`SECURITY_AUDIT_PROTOCOL.md`)
 
-- [ ] Ejecuté las comprobaciones disponibles.
-- [ ] Añadí o actualicé pruebas cuando corresponde.
-- [ ] No incluí secretos ni archivos generados.
+## Impacto
 
-## Riesgos y notas de despliegue
+- [ ] Sin cambios de comportamiento
+- [ ] Cambio de comportamiento documentado
+- [ ] Requiere migración o configuración
 
+## Evidencia
+
+<!-- Salida de tests, capturas o enlaces. -->
