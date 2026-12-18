@@ -82,16 +82,16 @@ export const LiquidLightArticleDrawer: React.FC<LiquidLightArticleDrawerProps> =
             </div>
 
             <h3 className="text-base sm:text-lg font-bold text-white leading-snug">
-              «{liquidLight.scientificArticle.title}»
+              «{liquidLight.scientificArticle?.title ?? 'Sin artículo asociado'}»
             </h3>
 
             <div className="text-xs font-mono text-purple-300/80 flex items-center gap-2">
               <BookOpen className="w-3.5 h-3.5 text-purple-400" />
-              <span>{liquidLight.scientificArticle.source}</span>
+              <span>{liquidLight.scientificArticle?.source ?? 'Sin fuente registrada'}</span>
             </div>
 
             <div className="p-3.5 rounded-xl bg-purple-950/20 border border-purple-500/20 text-xs sm:text-sm text-purple-100/90 leading-relaxed font-sans">
-              {liquidLight.scientificArticle.excerpt}
+              {liquidLight.scientificArticle?.excerpt ?? 'Esta ficha no incluye un artículo científico.'}
             </div>
           </div>
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { LightingMode, RepoCategory } from '../types';
+import { LightingMode } from '../types';
 import { Sparkles, Moon, Flame, Sun, Search, BookOpen, Globe, Shield, Terminal, Volume2, Stethoscope, RefreshCw } from 'lucide-react';
 
 interface HudHeaderProps {

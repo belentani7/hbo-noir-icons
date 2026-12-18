@@ -207,10 +207,10 @@ export const SwipeUpGlassDrawer: React.FC<SwipeUpGlassDrawerProps> = ({
                     )}
                   </div>
                   <div className="text-sm font-bold text-white font-sans">
-                    {repo.liquidLight.scientificArticle.title}
+                    {repo.liquidLight.scientificArticle?.title ?? 'Sin artículo asociado'}
                   </div>
                   <p className="text-xs text-neutral-400 font-mono line-clamp-2">
-                    {repo.liquidLight.scientificArticle.excerpt}
+                    {repo.liquidLight.scientificArticle?.excerpt ?? 'Esta ficha no incluye un artículo científico.'}
                   </p>
                 </div>
 
