@@ -14,6 +14,7 @@
 export type RepositoryCategory =
   | 'education'
   | 'art'
+  | 'design'
   | 'tooling'
   | 'audio'
   | 'web'
@@ -73,7 +74,7 @@ export interface LiquidLight {
   milkyGlow: number;
   refractiveIndex: number;
   /** Referencia o nota divulgativa que acompana al efecto. */
-  scientificArticle?: string;
+  scientificArticle?: { title: string; source: string; excerpt: string };
 }
 
 /** Un repositorio tal como lo presenta la experiencia. */
@@ -118,7 +119,8 @@ export type AppViewVersion =
   | 'zero-text';
 
 /** Modo de cascada de Apple (haptics + transiciones). */
-export type AppleCascadeMode = 'off' | 'subtle' | 'cinematic';
+export type DeviceExperience = 'tv' | 'desktop' | 'mobile' | 'smartwatch';
+export type AppleCascadeMode = 'wallet-stack' | 'cover-flow' | 'cylinder-crown' | 'off' | 'subtle' | 'cinematic';
 /** Categoria de una regla del motor de restricciones de diseno. */
 export interface RuleCategory {
   /** Identificador corto usado como clave y en las comparaciones. */

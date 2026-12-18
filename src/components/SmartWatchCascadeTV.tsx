@@ -758,7 +758,7 @@ export const SmartWatchCascadeTV: React.FC<SmartWatchCascadeTVProps> = ({
                   >
                     <Atom className="w-3.5 h-3.5 text-purple-400 shrink-0" />
                     <span className="truncate">
-                      Paper: «{currentRepo.liquidLight.scientificArticle.title}»
+                      Paper: «{currentRepo.liquidLight.scientificArticle?.title ?? 'Sin artículo asociado'}»
                     </span>
                   </div>
                 </div>
