@@ -1,0 +1,13 @@
+# Internal engineering files are retained in source control, not deployed to Pages.
+exclude:
+  - "AGENTS.md"
+  - "BIBLIA.md"
+  - "CHANGELOG.md"
+  - "CODEOWNERS"
+  - "DEPLOY.sh"
+  - "PUBLISH.md"
+  - "SECURITY_AUDIT_PROTOCOL.md"
+  - "hygiene.yml"
+  - "phalanx_report.json"
+  - "phalanx_shield.py"
+  - "tests/*"
